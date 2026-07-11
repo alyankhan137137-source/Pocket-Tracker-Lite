@@ -1,4 +1,4 @@
 # Pocket-Tracker-Lite
 This is my first project 
 <br>
-Author - Alyan khan
+Author - Alyan Khan from pakistan
